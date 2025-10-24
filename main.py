@@ -10,9 +10,6 @@ STORAGE_CONNECTION_STRING = "DefaultEndpointsProtocol=https;AccountName=ciathena
 CONTAINER_NAME = "api"
 BLOB_NAME = "domain_access_validation.json"
 
-# ==============================
-# Helper functions
-# ==============================
 
 def load_json_from_blob():
     """Load JSON data from Azure Blob Storage and return as DataFrame."""
